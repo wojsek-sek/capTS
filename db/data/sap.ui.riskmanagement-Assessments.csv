@@ -1,0 +1,3 @@
+ID,qualityRating,deliveryRating,comment,supplier_ID,createdAt,createdBy,modifiedAt,modifiedBy
+9029599f-94f2-434c-904e-3989e28198c5,95,12,comment-9029599,21025242-98c1-400f-834b-e7bd61ff92c4,2005-04-26T00:00:00.000Z,createdBy.5dja7@example.com,2023-11-06T00:00:00.000Z,modifiedBy.5dja7@example.net
+90296003-1aa3-463d-9d1c-a270986e8c22,60,79,comment-9029600,21025242-98c1-400f-834b-e7bd61ff92c4,2008-07-21T00:00:00.000Z,createdBy.5dja8@example.org,2019-12-25T00:00:00.000Z,modifiedBy.5dja8@example.org
